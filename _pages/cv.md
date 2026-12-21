@@ -27,8 +27,6 @@ toc:
 
 ## Professional Service
 
+- Guest Editor, Journal of Imaging
+- Chair, IS-ALL 2027 Workshop
 - Reviewer for IEEE Transactions on Multimedia, IEEE Transactions on Geoscience and Remote Sensing, and other top-tier journals and conferences
-
-## Honors
-
-- ESI Hot Paper & Highly Cited Paper (one paper)
