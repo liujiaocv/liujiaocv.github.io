@@ -13,7 +13,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am a Lecturer at the School of Artificial Intelligence and Data Science, Hebei University of Technology. I received my Ph.D. degree in Computer Science and Technology from Nankai University in 2025.
+I am a Lecturer at the School of Artificial Intelligence, Hebei University of Technology. I received my Ph.D. degree in Computer Science and Technology from Nankai University in 2025.
 
 My research focuses on image quality enhancement and object detection, especially for remote sensing imagery. I have published more than 10 papers in international journals and conferences, including IEEE Transactions on Multimedia and IEEE Transactions on Geoscience and Remote Sensing. One of my papers was selected as an ESI Hot Paper and Highly Cited Paper. I also serve as a reviewer for several top-tier journals and conferences.
 
