@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-One paper was accepted by IEEE Transactions on Geoscience and Remote Sensing.
+Our paper "EGA-Net: Edge-Guided Adaptive Network for Remote Sensing Thin Cloud Removal" was accepted by IEEE Transactions on Geoscience and Remote Sensing.
