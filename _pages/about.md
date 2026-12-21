@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: Lecturer · School of Artificial Intelligence and Data Science · Hebei University of Technology
 
 profile:
   align: right
