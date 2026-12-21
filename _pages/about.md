@@ -9,8 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>School of Artificial Intelligence and Data Science</p>
-    <p>Hebei University of Technology</p>
+    <p>School of Artificial Intelligence and Data Science, Hebei University of Technology</p>
     <p>Tianjin, China</p>
     <p>liujiao_hebut@163.com</p>
 
