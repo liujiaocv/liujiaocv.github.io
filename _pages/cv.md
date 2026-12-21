@@ -15,7 +15,7 @@ toc:
 
 ## Work Experience
 
-- **Lecturer**, School of Artificial Intelligence and Data Science, Hebei University of Technology, 2026–present
+- **Lecturer**, School of Artificial Intelligence, Hebei University of Technology, 2026–present
 
 ## Research Projects
 
