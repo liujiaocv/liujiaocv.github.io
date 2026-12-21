@@ -1,0 +1,5 @@
+# Add your co-authors here to customize how their names are displayed in citations.
+# Format:
+# "surname":
+#   - firstname: ["Full Name", "First Name Initials"]
+#     url: https://example.com
