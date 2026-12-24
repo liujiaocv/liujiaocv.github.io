@@ -19,6 +19,7 @@ toc:
 
 ## Research Projects
 
+- Principal Investigator, Open Fund of a Guangdong Provincial Key Laboratory, 2026
 - Principal Investigator, Natural Science Foundation of Hebei Province, 2026–2028
 
 ## Teaching

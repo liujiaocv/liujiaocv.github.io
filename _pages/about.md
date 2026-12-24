@@ -17,10 +17,6 @@ I am a Lecturer at the School of Artificial Intelligence, Hebei University of Te
 
 My research focuses on image quality enhancement and object detection, especially for remote sensing imagery. I have published more than 10 papers in international journals and conferences, including IEEE Transactions on Multimedia and IEEE Transactions on Geoscience and Remote Sensing. One of my papers was selected as an ESI Hot Paper and Highly Cited Paper. I also serve as a reviewer for several top-tier journals and conferences.
 
-## Grants
-
-- **Principal Investigator**, Open Fund of a Guangdong Provincial Key Laboratory, 2026.
-
 Students who are interested in image processing and remote sensing are welcome to join my team!
 
 You can also find my [official homepage at Hebei University of Technology](https://teacher.hebut.edu.cn/publish/2026a6ffef2a884a4a76b7d37c2f20f159e6009/index.html).
