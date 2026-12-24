@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper "Prior-Guided Cross-Spectrum Interaction Network for Noise-Robust SAR Object Detection" was accepted by Pattern Recognition.
+Our paper "Prior-Guided Cross-Spectrum Interaction Network for Noise-Robust SAR Object Detection" was accepted by Pattern Recognition, with Jiao Liu as the corresponding author.
